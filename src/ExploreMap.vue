@@ -89,7 +89,7 @@ watch(filtered,items=>{
    <p v-if="!filtered.length" class="empty">没有找到地点，试试换一个关键词或类别。</p>
    <article v-for="place in filtered" :key="place.id" class="explore-result" :data-selected="active?.id===place.id">
     <button class="explore-result-main" :aria-pressed="active?.id===place.id" @click="select(place)">
-     <MediaFrame v-if="placeImages(place)[0]" :src="placeImages(place)[0]"/>
+     <MediaFrame v-if="placeImages(place)[0]" :src="placeImages(place)[0]" :thumbnail="240"/>
      <span v-else class="explore-category-icon" :style="{'--category-ink':visualFor(primaryTag(place)).color}"><Icon :name="visualFor(primaryTag(place)).icon" :size="19"/></span>
      <span class="explore-result-copy">
       <strong>{{place.name}}</strong>
