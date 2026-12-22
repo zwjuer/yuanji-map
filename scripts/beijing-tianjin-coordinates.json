@@ -1,0 +1,44 @@
+{
+  "BJ001": {
+    "latitude": 39.91743,
+    "longitude": 116.39078,
+    "coordinateSystem": "WGS84",
+    "precision": "area",
+    "sourceUrl": "https://mapcarta.com/25574156"
+  },
+  "BJ003": {
+    "latitude": 39.99142,
+    "longitude": 116.39029,
+    "coordinateSystem": "WGS84",
+    "precision": "precise",
+    "sourceUrl": "https://mapcarta.com/25737266"
+  },
+  "BJ004": {
+    "latitude": 39.90983,
+    "longitude": 116.27475,
+    "coordinateSystem": "WGS84",
+    "precision": "precise",
+    "sourceUrl": "https://mapcarta.com/W107011057"
+  },
+  "BJ005": {
+    "latitude": 39.9295,
+    "longitude": 116.441,
+    "coordinateSystem": "WGS84",
+    "precision": "precise",
+    "sourceUrl": "https://mapcarta.com/W191693413"
+  },
+  "TJ003": {
+    "latitude": 39.1533636,
+    "longitude": 117.1802616,
+    "coordinateSystem": "WGS84",
+    "precision": "area",
+    "sourceUrl": "https://www.wikidata.org/wiki/Q750548"
+  },
+  "TJ004": {
+    "latitude": 39.07357,
+    "longitude": 117.16946,
+    "coordinateSystem": "WGS84",
+    "precision": "precise",
+    "sourceUrl": "https://mapcarta.com/W92711342"
+  }
+}

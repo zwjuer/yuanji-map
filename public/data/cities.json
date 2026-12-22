@@ -1,0 +1,29 @@
+[
+  {
+    "id": 0,
+    "name": "重庆",
+    "longitude": 106.55,
+    "latitude": 29.56,
+    "description": "山城街巷与双江风景",
+    "zoom": 13,
+    "cover": ""
+  },
+  {
+    "id": 1,
+    "name": "北京",
+    "longitude": 116.4,
+    "latitude": 39.9,
+    "description": "胡同与城市漫步",
+    "zoom": 12,
+    "cover": ""
+  },
+  {
+    "id": 5,
+    "name": "天津",
+    "longitude": 117.184,
+    "latitude": 39.118,
+    "description": "海河风景与津门美食",
+    "zoom": 12,
+    "cover": ""
+  }
+]

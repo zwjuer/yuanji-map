@@ -1,0 +1,221 @@
+[
+  {
+    "id": "guide-tianjin-one-day",
+    "title": "天津同款一日游",
+    "city": "天津",
+    "days": 1,
+    "startLabel": "西北角",
+    "keepOrder": true,
+    "placeIds": [
+      "TJ001",
+      "TJ007",
+      "TJ009",
+      "TJ010",
+      "TJ008",
+      "TJ006",
+      "TJ003",
+      "TJ002"
+    ],
+    "itinerary": [
+      [
+        "TJ001",
+        "TJ007",
+        "TJ009",
+        "TJ010",
+        "TJ008",
+        "TJ006",
+        "TJ003",
+        "TJ002"
+      ]
+    ],
+    "description": "王源天津Vlog同款路线",
+    "tips": "从西北角出发，按推荐顺序游览。五大道和意大利风情区可按现场步行情况调整停留时间。",
+    "tags": [
+      "同款美食",
+      "同款机位"
+    ],
+    "cover": "./images/tianjin-one-day.jpg"
+  },
+  {
+    "id": "guide-chongqing-yudong",
+    "title": "鱼洞成长记忆一日游",
+    "city": "重庆",
+    "days": 1,
+    "areas": [
+      "巴南区"
+    ],
+    "itinerary": [
+      [
+        "CQ021",
+        "CQ031",
+        "CQ107",
+        "CQ115",
+        "CQ108",
+        "CQ109"
+      ]
+    ],
+    "description": "沿鱼洞串联成长记忆和同款美食。",
+    "keepOrder": true,
+    "placeIds": [
+      "CQ021",
+      "CQ031",
+      "CQ107",
+      "CQ115",
+      "CQ108",
+      "CQ109"
+    ],
+    "tags": [
+      "同款美食",
+      "同款机位"
+    ],
+    "cover": "./images/chongqing1.jpg"
+  },
+  {
+    "id": "guide-chongqing-classic",
+    "title": "重庆五天四晚",
+    "city": "重庆",
+    "days": 5,
+    "areas": [
+      "渝中区经典打卡",
+      "南滨路寻迹",
+      "MV打卡点与中学记忆",
+      "鱼洞成长记忆",
+      "涂鸦一条街"
+    ],
+    "itinerary": [
+      [
+        "CQ101",
+        "CQ008",
+        "CQ103",
+        "CQ048",
+        "CQ004",
+        "CQ028"
+      ],
+      [
+        "CQ024",
+        "CQ025",
+        "CQ030",
+        "CQ001",
+        "CQ106",
+        "CQ011"
+      ],
+      [
+        "CQ012",
+        "CQ026",
+        "CQ104",
+        "CQ043",
+        "CQ045",
+        "CQ111"
+      ],
+      [
+        "CQ021",
+        "CQ031",
+        "CQ107",
+        "CQ115",
+        "CQ108",
+        "CQ109"
+      ],
+      [
+        "CQ007",
+        "CQ006",
+        "CQ005",
+        "CQ022"
+      ]
+    ],
+    "description": "五天串联重庆经典同款、南滨路风景、MV 取景、鱼洞成长记忆和演唱会场馆。",
+    "keepOrder": true,
+    "placeIds": [
+      "CQ101",
+      "CQ008",
+      "CQ103",
+      "CQ048",
+      "CQ004",
+      "CQ028",
+      "CQ024",
+      "CQ025",
+      "CQ030",
+      "CQ001",
+      "CQ106",
+      "CQ011",
+      "CQ012",
+      "CQ026",
+      "CQ104",
+      "CQ043",
+      "CQ045",
+      "CQ111",
+      "CQ021",
+      "CQ031",
+      "CQ107",
+      "CQ115",
+      "CQ108",
+      "CQ109",
+      "CQ007",
+      "CQ006",
+      "CQ005",
+      "CQ022"
+    ],
+    "tags": [
+      "同款美食",
+      "同款机位"
+    ],
+    "cover": "./images/chongqing2.jpg"
+  },
+  {
+    "id": "guide-chongqing-highlights",
+    "title": "重庆三天两晚",
+    "city": "重庆",
+    "days": 3,
+    "areas": [
+      "渝中区、江北区",
+      "南岸区、渝中区",
+      "九龙坡区、沙坪坝区"
+    ],
+    "itinerary": [
+      [
+        "CQ008",
+        "CQ004",
+        "CQ028"
+      ],
+      [
+        "CQ011",
+        "CQ001",
+        "CQ030",
+        "CQ024",
+        "CQ025",
+        "CQ012",
+        "CQ026"
+      ],
+      [
+        "CQ007",
+        "CQ006",
+        "CQ005",
+        "CQ043",
+        "CQ045"
+      ]
+    ],
+    "description": "适合周末及短途旅行，优先覆盖重庆主城区的代表性同款地点。",
+    "keepOrder": true,
+    "placeIds": [
+      "CQ008",
+      "CQ004",
+      "CQ028",
+      "CQ011",
+      "CQ001",
+      "CQ030",
+      "CQ024",
+      "CQ025",
+      "CQ012",
+      "CQ026",
+      "CQ007",
+      "CQ006",
+      "CQ005",
+      "CQ043",
+      "CQ045"
+    ],
+    "tags": [
+      "同款美食",
+      "同款机位"
+    ],
+    "cover": "./images/chongqing3.jpg"
+  }
+]

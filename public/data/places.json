@@ -1,0 +1,1166 @@
+[
+  {
+    "id": "CQ008",
+    "name": "九九豆花馆（解放碑步行街店）",
+    "city": "重庆",
+    "district": "渝中区",
+    "tags": [
+      "同款美食"
+    ],
+    "address": "新华路道门口9号附5号2楼",
+    "longitude": 106.58404,
+    "latitude": 29.559132,
+    "navigationTip": "小什字站7号口出站，向右直走至拐角处上二楼。下午3点结束营业，建议午餐前到；店内有较多凉菜。",
+    "description": "王源微博配文“久违了”，分享重庆家常美食。",
+    "sameStyleSource": "@TFBOYS-王源 微博截图",
+    "sameStyleDate": "2020-05-23",
+    "celebrityImages": [
+      "assets/images/places/chongqing-v6/CQ008_celebrity_01.jpg"
+    ],
+    "openingHours": "06:30—15:00",
+    "recommendedDishes": [
+      "豆花",
+      "凉菜"
+    ],
+    "sourceLinks": [
+      "https://post.smzdm.com/p/an5lg9l3/",
+      "https://www.toutiao.com/article/6848866996503708168/",
+      "https://www.sohu.com/a/400737162_103470",
+      "https://gs.ctrip.com/html5/you/foods/fooddetail/158/345682.html",
+      "https://www.xiaohongshu.com/explore/69fdd84d000000003700d1b8",
+      "https://ditu.amap.com/place/B00178XD3J"
+    ],
+    "verificationNote": ""
+  },
+  {
+    "id": "CQ012",
+    "name": "枇杷山彩虹楼梯",
+    "city": "重庆",
+    "district": "渝中区",
+    "tags": [
+      "同款机位"
+    ],
+    "address": "枇杷山正街一巷9号附近",
+    "longitude": 106.556924,
+    "latitude": 29.552342,
+    "navigationTip": "导航渝味晓宇火锅（枇杷山店），彩虹楼梯就在店旁。可在公共楼梯下方拍摄，或在对面开放公共区域寻找俯拍角度。",
+    "description": "王源与白色狗狗走在彩虹楼梯。",
+    "sameStyleSource": "《你的名字是世界瞒着我最大的事情》MV",
+    "celebrityImages": [
+      "assets/images/places/chongqing-v6/CQ012_celebrity_01.jpg"
+    ],
+    "sourceLinks": [
+      "https://www.bilibili.com/video/BV1N44y127yK/",
+      "https://www.douyin.com/video/7221433975460334851",
+      "https://m.ly.com/trip/detail/5648950",
+      "https://www.xiaohongshu.com/explore/69fdd84d000000003700d1b8"
+    ],
+    "verificationNote": "定位：渝味晓宇火锅枇杷山店参考点。"
+  },
+  {
+    "id": "CQ026",
+    "name": "李子坝（《小瞒》MV取景地）",
+    "city": "重庆",
+    "district": "渝中区",
+    "tags": [
+      "同款机位"
+    ],
+    "address": "李子坝站附近",
+    "longitude": 106.53766,
+    "latitude": 29.552892,
+    "navigationTip": "建议李子坝站2号口出站，右转步行约100米；原MV小卖部布景已变化，可对照截图寻找街景。",
+    "description": "MV杂货店夜景及王源与狗狗休息的场景。",
+    "sameStyleSource": "《你的名字是世界瞒着我最大的事情》MV",
+    "celebrityImages": [
+      "assets/images/places/chongqing-v6/CQ026_celebrity_01.jpg",
+      "assets/images/places/chongqing-v6/CQ026_celebrity_02.jpg"
+    ],
+    "sceneStatus": "原布景已拆除",
+    "sourceLinks": [
+      "https://www.sohu.com/a/493729286_100280982",
+      "https://www.xiaohongshu.com/explore/69fdd84d000000003700d1b8"
+    ],
+    "verificationNote": "原布景及座椅已拆除。 定位：李子坝站参考点，非MV原机位。"
+  },
+  {
+    "id": "CQ004",
+    "name": "山城巷",
+    "city": "重庆",
+    "district": "渝中区",
+    "tags": [
+      "同款机位"
+    ],
+    "address": "山城巷传统风貌区",
+    "longitude": 106.565949,
+    "latitude": 29.551978,
+    "navigationTip": "导航领事巷，从高处沿山城步道向下游览，建议预留约2小时。参考蓝色渔夫帽挥手照片中的栏杆和绿植寻找机位。",
+    "description": "蓝色渔夫帽挥手背影及回头照片；2023年客厅狂欢重庆站期间的山城客厅主题展。",
+    "sameStyleSource": "王源相关照片；山城客厅活动攻略",
+    "sameStyleDate": "2023-05-23至2023-05-29",
+    "celebrityImages": [
+      "assets/images/places/chongqing-v6/CQ004_celebrity_01.jpg",
+      "assets/images/places/chongqing-v6/CQ004_celebrity_02.jpg"
+    ],
+    "sourceLinks": [
+      "https://m.sohu.com/a/778276378_121106884",
+      "https://www.xiaohongshu.com/explore/69fdd84d000000003700d1b8",
+      "https://ditu.amap.com/place/B0KATUPO2L"
+    ],
+    "verificationNote": "定位：街区参考点。"
+  },
+  {
+    "id": "CQ028",
+    "name": "千厮门大桥",
+    "city": "重庆",
+    "district": "渝中区、江北区",
+    "tags": [
+      "同款机位"
+    ],
+    "address": "千厮门嘉陵江大桥公共步行区域",
+    "longitude": 106.57679,
+    "latitude": 29.569264,
+    "navigationTip": "桥上可拍洪崖洞夜景；若想复刻微博照片背景，粉丝攻略推荐江滩公园（大剧院站3-1号口），在开放江滩面向洪崖洞拍摄。19:00—20:00左右亮灯，实际以当天为准。",
+    "description": "以洪崖洞夜景为背景的微博照片。",
+    "sameStyleSource": "@TFBOYS-王源 微博配图",
+    "celebrityImages": [
+      "assets/images/places/chongqing-v6/CQ028_celebrity_01.jpg",
+      "assets/images/places/chongqing-v6/CQ028_celebrity_02.webp"
+    ],
+    "sourceLinks": [
+      "https://www.sohu.com/a/778276378_121106884",
+      "https://www.xiaohongshu.com/explore/69fdd84d000000003700d1b8",
+      "https://ditu.amap.com/place/B0FFGBJ8U6"
+    ],
+    "verificationNote": "照片背景明确；江滩仅为参考机位。 定位：桥梁参考点。"
+  },
+  {
+    "id": "CQ048",
+    "name": "解放碑",
+    "city": "重庆",
+    "district": "渝中区",
+    "tags": [
+      "同款机位"
+    ],
+    "address": "解放碑纪念碑",
+    "longitude": 106.575329,
+    "latitude": 29.557253,
+    "navigationTip": "临江门站1号出入口出站，导航解放碑纪念碑，在公共广场对照少年时期合照。",
+    "description": "少年时期双人合照。",
+    "sameStyleSource": "早期历史照片",
+    "celebrityImages": [
+      "assets/images/places/chongqing-v6/CQ048_celebrity_01.jpg"
+    ],
+    "sourceLinks": [
+      "https://www.xiaohongshu.com/explore/69fdd84d000000003700d1b8"
+    ],
+    "verificationNote": "定位：解放碑商圈参考点。"
+  },
+  {
+    "id": "CQ020",
+    "name": "日月光广场",
+    "city": "重庆",
+    "district": "渝中区",
+    "tags": [
+      "同款机位"
+    ],
+    "address": "较场口日月光中心广场",
+    "longitude": 106.572111,
+    "latitude": 29.553884,
+    "navigationTip": "导航重庆三峡银行（渝中支行），原自拍中的石狮子据攻略已移除；若只为复刻石狮子自拍，可不专程前往。",
+    "description": "少年时期石狮子自拍及早期组合活动照片。",
+    "sameStyleSource": "早期微博自拍、活动照片",
+    "celebrityImages": [
+      "assets/images/places/chongqing-v6/CQ020_celebrity_01.jpg",
+      "assets/images/places/chongqing-v6/CQ020_celebrity_02.jpg"
+    ],
+    "sceneStatus": "石狮子已移除",
+    "sourceLinks": [
+      "https://k.sina.cn/article_2629084881_9cb4a6d1034001i1b.html",
+      "https://www.xiaohongshu.com/explore/69fdd84d000000003700d1b8"
+    ],
+    "verificationNote": "石狮子移除；定位：日月光商场参考点。"
+  },
+  {
+    "id": "CQ101",
+    "name": "港渝广场老重庆梯坎",
+    "city": "重庆",
+    "district": "渝中区",
+    "tags": [
+      "同款机位"
+    ],
+    "address": "港渝广场公共梯坎",
+    "longitude": 106.587412,
+    "latitude": 29.560164,
+    "navigationTip": "导航港渝广场，找到红色招牌旁的公共楼梯，往下走几层，对照黑白写真寻找同款石梯。",
+    "description": "王源在老重庆石梯上的黑白写真。",
+    "sameStyleSource": "杂志写真",
+    "celebrityImages": [
+      "assets/images/places/chongqing-v6/CQ101_celebrity_01.jpg"
+    ],
+    "sourceLinks": [
+      "https://www.xiaohongshu.com/explore/69fdd84d000000003700d1b8"
+    ],
+    "verificationNote": "有写真及实景对照。 定位：港渝广场参考点。"
+  },
+  {
+    "id": "CQ113",
+    "name": "日落天台（恒大名都）",
+    "city": "重庆",
+    "district": "渝中区",
+    "tags": [
+      "同款机位"
+    ],
+    "address": "森林丽景酒店（龙湖时代天街重医附一院店）",
+    "longitude": 106.509975,
+    "latitude": 29.542475,
+    "navigationTip": "使用酒店公开地图定位作为周边参考",
+    "description": "王源微博配文“山城落日”。",
+    "sameStyleSource": "@TFBOYS-王源 微博截图",
+    "sameStyleDate": "2019-07-09",
+    "celebrityImages": [
+      "assets/images/places/chongqing-v6/NEW_sunset_celebrity_01.jpg",
+      "assets/images/places/chongqing-v6/NEW_sunset_celebrity_02.webp"
+    ],
+    "sceneStatus": "历史影像；天台开放状态不明",
+    "navigationTarget": "森林丽景酒店（龙湖时代天街重医附一院店）",
+    "verificationNote": "导航使用用户确认的酒店公开定位，不是天台入口。 定位：用户确认的酒店参考点，非天台入口。"
+  },
+  {
+    "id": "CQ103",
+    "name": "白象居",
+    "city": "重庆",
+    "district": "渝中区",
+    "tags": [
+      "同款机位"
+    ],
+    "address": "胖哥面庄（白象街店）附近",
+    "longitude": 106.585193,
+    "latitude": 29.556103,
+    "navigationTip": "导航胖哥面庄（白象街店），在附近公共街巷对照《羚羊》MV中的楼梯及建筑夹缝寻找机位。",
+    "description": "MV夜间楼梯和建筑夹缝场景。",
+    "sameStyleSource": "《羚羊》MV",
+    "celebrityImages": [
+      "assets/images/places/chongqing-v6/CQ103_celebrity_01.jpg"
+    ],
+    "sourceLinks": [
+      "https://www.xiaohongshu.com/explore/69fdd84d000000003700d1b8"
+    ],
+    "verificationNote": "定位：白象居区域参考点。"
+  },
+  {
+    "id": "CQ104",
+    "name": "牛角沱站",
+    "city": "重庆",
+    "district": "渝中区",
+    "tags": [
+      "同款机位"
+    ],
+    "address": "牛角沱轨道交通站",
+    "longitude": 106.542605,
+    "latitude": 29.560679,
+    "navigationTip": "在牛角沱站换乘3号线，沿鱼洞方向指示走至通道末端附近寻找江景机位；拍完可继续乘车前往鱼洞。",
+    "description": "MV中背影、江景及轨道画面。",
+    "sameStyleSource": "《羚羊》MV",
+    "celebrityImages": [
+      "assets/images/places/chongqing-v6/CQ104_celebrity_01.jpg"
+    ],
+    "sourceLinks": [
+      "https://www.xiaohongshu.com/explore/69fdd84d000000003700d1b8"
+    ],
+    "verificationNote": "定位：牛角沱站参考点。"
+  },
+  {
+    "id": "CQ024",
+    "name": "长江国际",
+    "city": "重庆",
+    "district": "南岸区",
+    "tags": [
+      "同款机位"
+    ],
+    "address": "长江国际建筑外部公共区域",
+    "longitude": 106.56656,
+    "latitude": 29.539571,
+    "navigationTip": "导航长江国际，楼外公共区域打卡；可与会展中心地下通道顺路安排。",
+    "description": "少年时期成长和训练记忆。",
+    "sameStyleSource": "成长历史资料",
+    "celebrityImages": [
+      "assets/images/places/chongqing-v6/CQ024_building.jpg"
+    ],
+    "sourceLinks": [
+      "https://yule.360.com/detail/3425565",
+      "https://www.xiaohongshu.com/explore/69fdd84d000000003700d1b8",
+      "https://ditu.amap.com/place/B001786RSC"
+    ],
+    "verificationNote": "定位：建筑参考点。"
+  },
+  {
+    "id": "CQ025",
+    "name": "地下通道",
+    "city": "重庆",
+    "district": "南岸区",
+    "tags": [
+      "同款机位"
+    ],
+    "address": "会展中心公交站附近公共地下通道",
+    "longitude": 106.561853,
+    "latitude": 29.533939,
+    "navigationTip": "导航会展中心公交站（工贸往长江国际方向），下车后向左寻找公共地下通道。",
+    "description": "少年时期在地下通道演唱《旋木》，2020年20岁生日直播重返通道的影像。",
+    "sameStyleSource": "TF家族微博、优酷及QQ音乐截图",
+    "celebrityImages": [
+      "assets/images/places/chongqing-v6/CQ025_celebrity_01.jpg",
+      "assets/images/places/chongqing-v6/CQ025_celebrity_02.jpg",
+      "assets/images/places/chongqing-v6/CQ025_celebrity_03.jpg"
+    ],
+    "sourceLinks": [
+      "https://www.weibo.com/ttarticle/p/show?id=2309404592639365480841",
+      "https://www.jiemian.com/article/5272532.html",
+      "https://newtalk.tw/news/view/2020-11-09/491369",
+      "https://www.xiaohongshu.com/explore/69fdd84d000000003700d1b8"
+    ],
+    "verificationNote": "定位：重庆国际会议展览中心参考点，非地下通道入口。"
+  },
+  {
+    "id": "CQ011",
+    "name": "南滨路钟楼广场",
+    "city": "重庆",
+    "district": "南岸区",
+    "tags": [
+      "同款机位"
+    ],
+    "address": "南滨路钟楼广场附近",
+    "longitude": 106.591817,
+    "latitude": 29.572515,
+    "navigationTip": "导航南滨路钟楼广场，过马路后右转直行约200米寻找甜甜圈雕塑。可与约1公里外的法国水师兵营旧址顺路安排。",
+    "description": "王源在南滨路钟楼广场附近圆形雕塑（甜甜圈）中的同款画面。",
+    "sameStyleSource": "视频截图",
+    "celebrityImages": [
+      "assets/images/places/chongqing-v6/CQ011_celebrity_01.jpg"
+    ],
+    "sourceLinks": [
+      "https://www.toutiao.com/article/6848866996503708168/",
+      "https://gs.ctrip.com/html5/you/travels/158/3983125.html",
+      "https://www.xiaohongshu.com/explore/69fdd84d000000003700d1b8"
+    ],
+    "verificationNote": "圆形雕塑作为钟楼广场的同款机位展示 定位：南滨路钟楼参考点。"
+  },
+  {
+    "id": "CQ001",
+    "name": "法国水师兵营旧址",
+    "city": "重庆",
+    "district": "南岸区",
+    "tags": [
+      "同款机位"
+    ],
+    "address": "法国水师兵营旧址",
+    "longitude": 106.584463,
+    "latitude": 29.579484,
+    "navigationTip": "导航法国水师兵营旧址，攻略指向tatamill场馆内的露台、拱门栏杆和木楼梯三处机位。无需预约，实际开放及预约规则以场馆公告为准。",
+    "description": "杂志写真：露台、拱门栏杆及木楼梯。",
+    "sameStyleSource": "《悦游 Traveler》杂志",
+    "celebrityImages": [
+      "assets/images/places/chongqing-v6/CQ001_celebrity_01.jpg",
+      "assets/images/places/chongqing-v6/CQ001_celebrity_02.jpg",
+      "assets/images/places/chongqing-v6/CQ001_celebrity_03.jpg"
+    ],
+    "sourceLinks": [
+      "https://www.sohu.com/a/400737162_103470",
+      "https://www.xiaohongshu.com/explore/69fdd84d000000003700d1b8",
+      "https://ditu.amap.com/place/B001709X4F"
+    ],
+    "verificationNote": "定位：旧址POI。"
+  },
+  {
+    "id": "CQ030",
+    "name": "下浩里",
+    "city": "重庆",
+    "district": "南岸区",
+    "tags": [
+      "同款机位"
+    ],
+    "address": "下浩里老街",
+    "longitude": 106.595746,
+    "latitude": 29.557588,
+    "navigationTip": "从下浩里3号出入口向上走，右转寻找“龙门街”标识；石雕机位可参考比利时餐厅正对面，其他机位参考“公主的花园”附近。攻略称夜景19:00—20:00左右亮灯，实际以当天为准。",
+    "description": "探访老街、弯腰查看石洞和雕塑。",
+    "sameStyleSource": "@TFBOYS-王源 微博配图",
+    "celebrityImages": [
+      "assets/images/places/chongqing-v6/CQ030_celebrity_01.jpg"
+    ],
+    "sourceLinks": [
+      "https://www.sohu.com/a/839481199_120011544",
+      "https://www.xiaohongshu.com/explore/69fdd84d000000003700d1b8",
+      "https://ditu.amap.com/place/B0FFHS7UNC"
+    ],
+    "verificationNote": "已有石雕照片。 定位：街区参考点。"
+  },
+  {
+    "id": "CQ019",
+    "name": "南坪万达广场",
+    "city": "重庆",
+    "district": "南岸区",
+    "tags": [
+      "同款机位"
+    ],
+    "address": "南坪万达广场",
+    "longitude": 106.56924,
+    "latitude": 29.525632,
+    "navigationTip": "导航商场，在外部公共广场参考历史照片。",
+    "description": "少年时期街头演唱。",
+    "sameStyleSource": "早期路演照片",
+    "celebrityImages": [
+      "assets/images/places/chongqing-v6/CQ019_celebrity_01.jpg"
+    ],
+    "sourceLinks": [
+      "https://k.sina.cn/article_2629084881_9cb4a6d1034001i1b.html",
+      "https://ditu.amap.com/place/B0FFGSI3QP"
+    ],
+    "verificationNote": "照片可见万达广场标识。 定位：商场参考点。"
+  },
+  {
+    "id": "CQ006",
+    "name": "交通茶馆（陈安健店）",
+    "city": "重庆",
+    "district": "九龙坡区",
+    "tags": [
+      "同款机位"
+    ],
+    "address": "黄桷坪交通茶馆",
+    "longitude": 106.542732,
+    "latitude": 29.488645,
+    "navigationTip": "从胡记蹄花汤出来向左直走即可到达。茶位约10元/人，实际价格以店内为准。",
+    "description": "王源在茶馆喝茶。",
+    "sameStyleSource": "《年味有FUN》",
+    "celebrityImages": [
+      "assets/images/places/chongqing-v6/CQ006_celebrity_01.jpg"
+    ],
+    "averageCost": "10元/人茶位",
+    "sourceLinks": [
+      "https://www.dzwww.com/yule/tt/201901/t20190111_18283121.htm",
+      "https://k.sina.cn/article_2481483874_93e8706200100gjlb.html",
+      "https://touch.travel.qunar.com/poi/23479278",
+      "https://www.xiaohongshu.com/explore/69fdd84d000000003700d1b8",
+      "https://ditu.amap.com/place/B001790I1V"
+    ],
+    "verificationNote": "节目截图可见茶馆招牌；价格非实时核实。 定位：门店POI。"
+  },
+  {
+    "id": "CQ007",
+    "name": "胡记蹄花汤",
+    "city": "重庆",
+    "district": "九龙坡区",
+    "tags": [
+      "同款美食"
+    ],
+    "address": "黄桷坪街5号附1号",
+    "longitude": 106.54305,
+    "latitude": 29.489075,
+    "navigationTip": "18号线四川美术学院站4号口出站，店旁是建设银行。攻略称猪蹄炖得软糯、蘸料不辣，单份分量较大，可按人数点餐。",
+    "description": "王源在节目中用餐。",
+    "sameStyleSource": "《年味有FUN》",
+    "celebrityImages": [
+      "assets/images/places/chongqing-v6/CQ007_celebrity_01.jpg"
+    ],
+    "openingHours": "10:00—20:00",
+    "recommendedDishes": [
+      "蹄花汤"
+    ],
+    "sourceLinks": [
+      "https://www.dzwww.com/yule/tt/201901/t20190111_18283121.htm",
+      "https://k.sina.cn/article_2481483874_93e8706200100gjlb.html",
+      "https://post.smzdm.com/p/an5lg9l3/",
+      "https://www.xiaohongshu.com/explore/69fdd84d000000003700d1b8",
+      "https://ditu.amap.com/place/B001708OBU"
+    ],
+    "verificationNote": "旧资料门牌、营业时间有差异；以实际为准。 定位：门店POI。"
+  },
+  {
+    "id": "CQ005",
+    "name": "黄桷坪涂鸦艺术街",
+    "city": "重庆",
+    "district": "九龙坡区",
+    "tags": [
+      "同款机位"
+    ],
+    "address": "黄桷坪正街",
+    "longitude": 106.539867,
+    "latitude": 29.488979,
+    "navigationTip": "从交通茶馆出来左转约50米到涂鸦街入口；导航喜鹊趣味集合馆，寻找附近王源相关粉丝涂鸦。原节目同款涂鸦尚未找到，现有墙绘可能更新。",
+    "description": "《年味有FUN》中的涂鸦画面；街区现有王源相关涂鸦。",
+    "sameStyleSource": "《年味有FUN》及粉丝实景照片",
+    "celebrityImages": [
+      "assets/images/places/chongqing-v6/CQ005_celebrity_01.png"
+    ],
+    "sceneStatus": "原涂鸦位置待核实",
+    "sourceLinks": [
+      "https://www.dzwww.com/yule/tt/201901/t20190111_18283121.htm",
+      "https://k.sina.cn/article_2481483874_93e8706200100gjlb.html",
+      "https://www.xiaohongshu.com/explore/69fdd84d000000003700d1b8"
+    ],
+    "verificationNote": "原节目涂鸦位置尚未找到；现有王源相关涂鸦为粉丝创作实景，可能随时间更新。 定位：涂鸦街参考点。"
+  },
+  {
+    "id": "CQ022",
+    "name": "重庆奥体中心体育场",
+    "city": "重庆",
+    "district": "九龙坡区",
+    "tags": [
+      "演唱会"
+    ],
+    "address": "重庆奥体中心体育场",
+    "longitude": 106.506004,
+    "latitude": 29.525934,
+    "navigationTip": "导航场馆，非演出期间仅在开放公共区域拍照。攻略未给具体出口。",
+    "description": "2025年7月26日宇宙超级无敌大狂欢巡回演唱会重庆站。",
+    "sameStyleSource": "王源2025「宇宙超级无敌大狂欢」巡回演唱会重庆站",
+    "sameStyleDate": "2025-07-26",
+    "celebrityImages": [
+      "assets/images/places/chongqing-v6/CQ022_celebrity_01.jpg"
+    ],
+    "sourceLinks": [
+      "https://www.bilibili.com/list/1025115216?bvid=BV15c81zLEtU&oid=114946461535670",
+      "https://whlyw.cq.gov.cn/zwgk_221/fdzdgknr/xzxk/xzxkjg/whxzxkjg/202508/t20250805_14875973.html",
+      "https://k.sina.com.cn/article_2334405025_8b2431a100101a816.html?from=ent&subch=star",
+      "https://ditu.amap.com/place/B0017821GK"
+    ],
+    "verificationNote": "定位：场馆园区参考点。"
+  },
+  {
+    "id": "CQ045",
+    "name": "恩心小镇咖啡馆",
+    "city": "重庆",
+    "district": "沙坪坝区",
+    "tags": [
+      "同款机位"
+    ],
+    "address": "沙坪坝区沙南街1号附1-8号，3楼",
+    "longitude": 106.462099,
+    "latitude": 29.561452,
+    "navigationTip": "沙坪坝站1号口出站，步行约800米至南开中学附近。咖啡馆在3楼，攻略提示招牌较小，注意辨认；出发前确认营业。",
+    "description": "校庆后与同学聚会时骑木马。",
+    "sameStyleSource": "@TFBOYS-王源 微博截图",
+    "sameStyleDate": "2014-10-15",
+    "celebrityImages": [
+      "assets/images/places/chongqing-v6/CQ045_celebrity_01.jpg"
+    ],
+    "sourceLinks": [
+      "https://www.toutiao.com/article/6848866996503708168/",
+      "https://k.sina.cn/article_2629084881_9cb4a6d1034001i1b.html",
+      "https://www.xiaohongshu.com/explore/69fdd84d000000003700d1b8",
+      "https://you.ctrip.com/food/chongqing158/15041173.html",
+      "https://www.cqnews.net/1/detail/content_50767730.html"
+    ],
+    "verificationNote": " 地址：用户确认采用；携程支持门牌，华龙网历史报道支持楼层；当前营业未核实。 定位：用户确认的咖啡馆POI。"
+  },
+  {
+    "id": "CQ043",
+    "name": "重庆南开中学",
+    "city": "重庆",
+    "district": "沙坪坝区",
+    "tags": [
+      "同款机位"
+    ],
+    "address": "重庆市沙坪坝区重庆南开中学",
+    "longitude": 106.45693,
+    "latitude": 29.559844,
+    "navigationTip": "导航南开中学南门。",
+    "description": "王源曾就读于此。",
+    "sameStyleSource": "早期节目截图",
+    "celebrityImages": [
+      "assets/images/places/chongqing-v6/CQ043_celebrity_01.jpg"
+    ],
+    "verificationNote": "定位：用户确认的学校公开定位，仅校外。"
+  },
+  {
+    "id": "CQ111",
+    "name": "小王少龙火锅（沙南街店）",
+    "city": "重庆",
+    "district": "沙坪坝区",
+    "tags": [
+      "同款美食"
+    ],
+    "address": "沙坪坝区沙南街8号",
+    "longitude": 106.46254,
+    "latitude": 29.56137,
+    "navigationTip": "导航小王少龙火锅（沙南街店），位于南开中学正门对面，攻略建议经公共过街天桥前往。同款包厢可向店家询问。",
+    "description": "同款包厢。",
+    "sameStyleSource": "王源同款包厢。",
+    "celebrityImages": [
+      "assets/images/places/chongqing-v6/CQ111_room.jpg"
+    ],
+    "sourceLinks": [
+      "https://www.xiaohongshu.com/explore/69fdd84d000000003700d1b8",
+      "https://gs.ctrip.com/html5/you/foods/fooddetail/158/5415181.html"
+    ],
+    "verificationNote": "定位：用户确认的门店POI。"
+  },
+  {
+    "id": "CQ106",
+    "name": "斜坡便利店",
+    "city": "重庆",
+    "district": "江北区",
+    "tags": [
+      "同款机位"
+    ],
+    "address": "江北区建新北路一支路8号附近，观音桥阳光世纪对面",
+    "longitude": 106.534218,
+    "latitude": 29.575698,
+    "navigationTip": "导航建新北路一支路8号附近，参考观音桥阳光世纪对面的便利店、饮料冰柜及斜坡；注意道路通行。",
+    "description": "王源在饮料冰柜旁的街头写真。",
+    "sameStyleSource": "《悦游 Traveler》杂志",
+    "celebrityImages": [
+      "assets/images/places/chongqing-v6/CQ106_celebrity_01.jpg"
+    ],
+    "openingHours": "24小时",
+    "navigationTarget": "阳光世纪购物中心",
+    "sourceLinks": [
+      "https://www.xiaohongshu.com/explore/69fdd84d000000003700d1b8"
+    ],
+    "verificationNote": "地址：用户确认采用的攻略参考地址；具体店铺定位待核实。 定位：阳光世纪购物中心参考点。"
+  },
+  {
+    "id": "CQ021",
+    "name": "华熙LIVE·鱼洞（华熙文化体育中心）",
+    "city": "重庆",
+    "district": "巴南区",
+    "tags": [
+      "演唱会"
+    ],
+    "address": "华熙LIVE·鱼洞",
+    "longitude": 106.509397,
+    "latitude": 29.378261,
+    "navigationTip": "鱼洞站7号口出站，可与鱼洞美食及纪录片打卡点安排在同一天。",
+    "description": "2023年客厅狂欢重庆站演唱会。",
+    "sameStyleSource": "王源2023「客厅狂欢」巡回演唱会重庆站",
+    "sameStyleDate": "2023-05-27至2023-05-28",
+    "celebrityImages": [
+      "assets/images/places/chongqing-v6/CQ021_celebrity_01.jpg"
+    ],
+    "sourceLinks": [
+      "https://app.cqrb.cn/html/2023-05-29/1400151_pc.html",
+      "https://www.cqnews.net/1/detail/1112156511406264320/web/content_1112156511406264320.html",
+      "https://www.xiaohongshu.com/explore/69fdd84d000000003700d1b8",
+      "https://ditu.amap.com/place/B0FFJY59Z4"
+    ],
+    "verificationNote": "定位：园区M空间参考点。"
+  },
+  {
+    "id": "CQ031",
+    "name": "龙记山城汤圆（鱼洞店）",
+    "city": "重庆",
+    "district": "巴南区",
+    "tags": [
+      "同款美食"
+    ],
+    "address": "重庆市巴南区鱼洞（龙记山城汤圆鱼洞店）",
+    "longitude": 106.524365,
+    "latitude": 29.382579,
+    "navigationTip": "导航龙记山城汤圆（鱼洞店），有多家分店。攻略推荐老红糖水果冰汤圆，可能含醪糟、葡萄干和山楂，不喜欢这些配料可提前询问。",
+    "description": "王源微博称“冰汤圆是好吃的”。",
+    "sameStyleSource": "@TFBOYS-王源 微博截图",
+    "sameStyleDate": "2023-05-27",
+    "celebrityImages": [
+      "assets/images/places/chongqing-v6/CQ031_celebrity_01.jpg"
+    ],
+    "recommendedDishes": [
+      "老红糖水果冰汤圆",
+      "凉面"
+    ],
+    "sourceLinks": [
+      "https://post.smzdm.com/p/ago3qk3m/",
+      "https://www.xiaohongshu.com/explore/69fdd84d000000003700d1b8"
+    ],
+    "verificationNote": "微博仅支持冰汤圆喜好；品牌、分店及具体口味为攻略推荐，非到访证明。鱼洞店名称及坐标由用户确认。 定位：用户确认的鱼洞店POI。"
+  },
+  {
+    "id": "CQ114",
+    "name": "滨江花园",
+    "city": "重庆",
+    "district": "巴南区",
+    "tags": [
+      "纪录片打卡点"
+    ],
+    "address": "滨江花园",
+    "longitude": 106.509442,
+    "latitude": 29.390357,
+    "sameStyleSource": "王源重庆演唱会纪录片",
+    "celebrityImages": [
+      "assets/images/places/chongqing-v6/CQ114_celebrity_01.png"
+    ],
+    "navigationTarget": "滨江花园",
+    "navigationTip": "纪录片中提到小时候的家。",
+    "description": "纪录片中提到小时候的家。",
+    "verificationNote": "。"
+  },
+  {
+    "id": "CQ107",
+    "name": "老幺面馆",
+    "city": "重庆",
+    "district": "巴南区",
+    "tags": [
+      "同款美食",
+      "纪录片打卡点"
+    ],
+    "address": "巴南区新农街44号-49，广阳烧酒坊斜对面",
+    "longitude": 106.517723,
+    "latitude": 29.3867,
+    "navigationTip": "导航富荣餐馆（新农街店），老幺面馆在其旁边、广阳烧酒坊斜对面。攻略推荐重庆小面，可参考纪录片中的靠窗座位；营业情况以现场为准。",
+    "description": "王源回到家乡在面馆靠窗位置用餐。",
+    "sameStyleSource": "王源重庆演唱会纪录片",
+    "celebrityImages": [
+      "assets/images/places/chongqing-v6/CQ107_celebrity_01.jpg"
+    ],
+    "recommendedDishes": [
+      "重庆小面"
+    ],
+    "navigationTarget": "富荣餐馆（新农街店）",
+    "sourceLinks": [
+      "https://www.xiaohongshu.com/explore/69fdd84d000000003700d1b8"
+    ],
+    "verificationNote": "定位：用户确认的富荣餐馆参考点，非面馆POI。"
+  },
+  {
+    "id": "CQ108",
+    "name": "独一处饺子馆",
+    "city": "重庆",
+    "district": "巴南区",
+    "tags": [
+      "同款美食",
+      "纪录片打卡点"
+    ],
+    "address": "巴南区鱼洞街道新民街329号",
+    "longitude": 106.507075,
+    "latitude": 29.390075,
+    "navigationTip": "导航独一处饺子馆（新民街329号），辨认蓝底白字招牌。可与大江小学、莲花街楼梯顺路安排；历史门牌有差异，以实际门头为准。",
+    "description": "纪录片回忆小时候经常吃的饺子馆。",
+    "sameStyleSource": "王源重庆演唱会纪录片",
+    "celebrityImages": [
+      "assets/images/places/chongqing-v6/CQ108_celebrity_01.jpg"
+    ],
+    "recommendedDishes": [
+      "饺子"
+    ],
+    "sourceLinks": [
+      "https://www.xiaohongshu.com/explore/69fdd84d000000003700d1b8",
+      "https://scjgj.cq.gov.cn/zz/bnq/zwgk/fdzdgknr_146781/xzxk_146787/xzspjg/202607/t20260707_15802972.html",
+      "https://www.trip.com/restaurant/china/chongqing/detail/restaurant-11569478/"
+    ],
+    "verificationNote": "地址：2026年7月1日食品经营许可支持329号；历史旅游资料为325号，以用户确认的329号为准。 定位：用户确认的饺子馆POI。"
+  },
+  {
+    "id": "CQ115",
+    "name": "大江小学",
+    "city": "重庆",
+    "district": "巴南区",
+    "tags": [
+      "纪录片打卡点"
+    ],
+    "address": "重庆市巴南区大江小学",
+    "longitude": 106.505228,
+    "latitude": 29.390413,
+    "navigationTip": "导航学校公开地图定位。",
+    "description": "小学时期校园活动及成长经历。",
+    "sameStyleSource": "早期校园照片、重庆演唱会纪录片相关素材",
+    "celebrityImages": [
+      "assets/images/places/chongqing-v6/NEW_primary_celebrity_01.jpg"
+    ],
+    "verificationNote": "定位：用户确认的学校公开定位，仅校外。"
+  },
+  {
+    "id": "CQ109",
+    "name": "莲花街公交站附近楼梯",
+    "city": "重庆",
+    "district": "巴南区",
+    "tags": [
+      "同款机位",
+      "纪录片打卡点"
+    ],
+    "address": "巴南区莲花街公交站附近",
+    "longitude": 106.504423,
+    "latitude": 29.386044,
+    "navigationTip": "导航莲花街公交站。攻略建议从独一处饺子馆沿公共道路直行，经过圆形车道后继续直行，对照纪录片寻找楼梯。",
+    "description": "纪录片中回忆小时候觉得很高的楼梯。",
+    "sameStyleSource": "王源重庆演唱会纪录片",
+    "celebrityImages": [
+      "assets/images/places/chongqing-v6/CQ109_celebrity_01.jpg"
+    ],
+    "navigationTarget": "大江中路与莲花街交叉口",
+    "sourceLinks": [
+      "https://www.xiaohongshu.com/explore/69fdd84d000000003700d1b8"
+    ],
+    "verificationNote": "具体楼梯位置待核实。 地址：用户确认采用的公交站参考地址；楼梯具体位置待核实。 定位：大江中路与莲花街交叉口附近参考点。"
+  },
+  {
+    "id": "TJ001",
+    "name": "马记大锅煮（复兴路红桥清真店）",
+    "city": "天津",
+    "district": "红桥区",
+    "tags": [
+      "同款美食"
+    ],
+    "address": "复兴路附近",
+    "longitude": 117.163125,
+    "latitude": 39.144875,
+    "navigationTip": "按粉丝攻略搜索复兴路红桥清真店，勿误选河北区总店。",
+    "description": "Vlog中点选大锅煮串串。",
+    "sameStyleSource": "王源天津站抖音Vlog",
+    "celebrityImages": [
+      "assets/images/places/tianjin/TJ001_celebrity_01.jpeg"
+    ],
+    "recommendedDishes": [
+      "鱼豆腐",
+      "牛腩",
+      "牛肺",
+      "牛肉头",
+      "牛蹄筋"
+    ],
+    "verificationNote": "分店来自粉丝攻略，具体门牌待核实。 坐标由用户确认（GCJ-02）。"
+  },
+  {
+    "id": "TJ002",
+    "name": "小胖老味刨冰",
+    "city": "天津",
+    "district": "河北区",
+    "tags": [
+      "同款美食"
+    ],
+    "address": "王串场五号路天美国际幼儿园对面",
+    "longitude": 117.228189,
+    "latitude": 39.159804,
+    "navigationTip": "认准居民楼旁红色招牌，可询问同款口味。",
+    "description": "Vlog中品尝刨冰。",
+    "sameStyleSource": "王源天津站抖音Vlog",
+    "celebrityImages": [
+      "assets/images/places/tianjin/TJ002_celebrity_01.jpeg",
+      "assets/images/places/tianjin/TJ002_celebrity_02.jpeg"
+    ],
+    "recommendedDishes": [
+      "老味刨冰"
+    ],
+    "sourceLinks": [
+      "https://you.ctrip.com/food/154/22547536.html"
+    ],
+    "verificationNote": "具体口味为粉丝推测。 坐标由用户确认（GCJ-02）。"
+  },
+  {
+    "id": "TJ003",
+    "name": "天津之眼",
+    "city": "天津",
+    "district": "红桥区、河北区交界",
+    "tags": [
+      "同款机位"
+    ],
+    "address": "永乐桥附近",
+    "longitude": 117.186604,
+    "latitude": 39.154447,
+    "navigationTip": "沿永乐桥两侧公共步道对照截图寻找机位，卧推器材参考少年宫一侧。",
+    "description": "海河边散步、楼梯及公共健身器材卧推。",
+    "sameStyleSource": "王源天津站抖音Vlog",
+    "celebrityImages": [
+      "assets/images/places/tianjin/TJ003_celebrity_01.jpeg"
+    ],
+    "verificationNote": "沿用旧版景区参考坐标，非卧推机位，尚未重新核实。"
+  },
+  {
+    "id": "TJ004",
+    "name": "天津奥林匹克中心体育场",
+    "city": "天津",
+    "district": "南开区",
+    "tags": [
+      "演唱会"
+    ],
+    "address": "宾水西道3号",
+    "longitude": 117.175843,
+    "latitude": 39.074587,
+    "navigationTip": "体育中心地铁站A口附近，入场以现场安排为准。",
+    "description": "2026年5月23日王源天津站演唱会。",
+    "sameStyleSource": "王源2026「宇宙超级无敌大大狂欢」巡回演唱会天津站",
+    "celebrityImages": [
+      "assets/images/places/tianjin/TJ004_celebrity_01.jpeg"
+    ],
+    "sameStyleDate": "2026-05-23",
+    "sourceLinks": [
+      "https://ditu.amap.com/place/B00160E4W9"
+    ],
+    "verificationNote": "高德体育场POI；演出信息来自用户提供海报。"
+  },
+  {
+    "id": "TJ006",
+    "name": "狮子林桥",
+    "city": "天津",
+    "district": "红桥区",
+    "tags": [
+      "同款机位"
+    ],
+    "address": "狮子林桥",
+    "longitude": 117.19444,
+    "latitude": 39.146994,
+    "navigationTip": "对照石狮子及背景建筑寻找公共步道机位。",
+    "description": "与石狮子合影。",
+    "sameStyleSource": "王源天津站抖音Vlog",
+    "celebrityImages": [
+      "assets/images/places/tianjin/TJ006_celebrity_01.jpeg"
+    ],
+    "sourceLinks": [
+      "https://ditu.amap.com/place/B0FFHUL18Y"
+    ],
+    "verificationNote": "高德桥梁POI，非精确合影机位。"
+  },
+  {
+    "id": "TJ007",
+    "name": "如饴富食",
+    "city": "天津",
+    "district": "和平区",
+    "tags": [
+      "同款美食"
+    ],
+    "address": "大理道40号",
+    "longitude": 117.203201,
+    "latitude": 39.110984,
+    "navigationTip": "询问店员同款口味。",
+    "description": "Vlog中试吃特色冰淇淋。",
+    "sameStyleSource": "王源天津站抖音Vlog",
+    "celebrityImages": [
+      "assets/images/places/tianjin/TJ007_celebrity_01.jpeg"
+    ],
+    "recommendedDishes": [
+      "麻酱＋豆浆",
+      "香蕉凤梨＋羊角脆",
+      "酱豆腐＋槐花"
+    ],
+    "verificationNote": "地址及口味来自粉丝攻略。 坐标由用户确认（GCJ-02）。"
+  },
+  {
+    "id": "TJ008",
+    "name": "桂发祥（意风街店）",
+    "city": "天津",
+    "district": "河北区",
+    "tags": [
+      "同款美食"
+    ],
+    "address": "光复道街民生大厦3、5号（博爱道与民生路交口）",
+    "longitude": 117.200732,
+    "latitude": 39.132919,
+    "navigationTip": "认准意风街直营店及大型麻花展柜。",
+    "description": "打卡大型麻花展柜及天津特产。",
+    "sameStyleSource": "王源天津站抖音Vlog",
+    "celebrityImages": [
+      "assets/images/places/tianjin/TJ008_celebrity_01.jpeg"
+    ],
+    "recommendedDishes": [
+      "麻花",
+      "狗屎糖",
+      "孙悟空山楂卷"
+    ],
+    "openingHours": "08:30—21:00",
+    "sourceLinks": [
+      "https://www.gfx.com.cn/class/35"
+    ],
+    "verificationNote": "门店地址及营业时间来自品牌官网。 坐标由用户确认（GCJ-02）。"
+  },
+  {
+    "id": "TJ009",
+    "name": "意大利风情区",
+    "city": "天津",
+    "district": "河北区",
+    "tags": [
+      "同款机位"
+    ],
+    "address": "进步道34号",
+    "longitude": 117.20028,
+    "latitude": 39.136238,
+    "navigationTip": "在第一工人文化宫门口附近对照背景寻找机位。",
+    "description": "Vlog中的意风区Citywalk街景。",
+    "sameStyleSource": "王源天津站抖音Vlog",
+    "celebrityImages": [
+      "assets/images/places/tianjin/TJ009_celebrity_01.jpeg"
+    ],
+    "sourceLinks": [
+      "https://ditu.amap.com/place/B00160E5VG"
+    ],
+    "verificationNote": "高德街区参考点，非文化宫门口精确机位。"
+  },
+  {
+    "id": "TJ010",
+    "name": "马可波罗广场",
+    "city": "天津",
+    "district": "河北区",
+    "tags": [
+      "同款美食"
+    ],
+    "address": "民族路与自由道交口",
+    "longitude": 117.198669,
+    "latitude": 39.134498,
+    "navigationTip": "在广场附近寻找海河牛奶摊位，摊位可能变动。",
+    "description": "Vlog中偶遇海河牛奶摊位。",
+    "sameStyleSource": "王源天津站抖音Vlog",
+    "celebrityImages": [
+      "assets/images/places/tianjin/TJ010_celebrity_01.jpeg"
+    ],
+    "recommendedDishes": [
+      "海河牛奶（栀子奶白味）"
+    ],
+    "sourceLinks": [
+      "https://ditu.amap.com/place/B00160E50Q"
+    ],
+    "verificationNote": "口味来自粉丝攻略。 坐标由用户确认（GCJ-02）。"
+  },
+  {
+    "id": "BJ001",
+    "name": "过早morning（春秀路店）",
+    "city": "北京",
+    "district": "东城区",
+    "tags": [
+      "同款美食"
+    ],
+    "address": "春秀路太平庄10号",
+    "longitude": 116.444768,
+    "latitude": 39.938905,
+    "navigationTip": "导航至春秀路店，具体同款座位以现场为准。",
+    "description": "王源在节目中提及过早热干面。",
+    "sameStyleSource": "《毛雪汪》",
+    "celebrityImages": [
+      "assets/images/places/beijing/BJ001_celebrity_01.jpeg"
+    ],
+    "recommendedDishes": [
+      "牛肉热干面"
+    ],
+    "verificationNote": "门店关联来自粉丝攻略，行政区及门牌仍建议核对。 坐标由用户提供（GCJ-02）。"
+  },
+  {
+    "id": "BJ002",
+    "name": "华贸桥（大望路地铁站）",
+    "city": "北京",
+    "district": "朝阳区",
+    "tags": [
+      "纪录片打卡点"
+    ],
+    "address": "建国路华贸中心附近",
+    "longitude": 116.475783,
+    "latitude": 39.908287,
+    "navigationTip": "大望路站H口出站，寻找华贸中心标识及华贸桥桥体。",
+    "description": "纪录片中经过地铁站出口及华贸桥。",
+    "sameStyleSource": "《今天我可以描述烟花绽放的样子》",
+    "celebrityImages": [
+      "assets/images/places/beijing/BJ002_celebrity_01.jpeg",
+      "assets/images/places/beijing/BJ002_celebrity_02.jpeg"
+    ],
+    "verificationNote": "具体机位以原图对照。 坐标由用户提供（GCJ-02）。"
+  },
+  {
+    "id": "BJ003",
+    "name": "山城棒棒军手作火锅·天花板手撕水牛鲜毛肚（北京店）",
+    "city": "北京",
+    "district": "朝阳区",
+    "tags": [
+      "同款机位"
+    ],
+    "address": "高碑店乡北花园村1号超级蜂巢H座108号",
+    "longitude": 116.548265,
+    "latitude": 39.898665,
+    "navigationTip": "导航至北京店，询问祝福手牌是否仍保留。",
+    "description": "微博照片中的粉丝手写祝福手牌。",
+    "sameStyleSource": "2026年7月王源微博",
+    "celebrityImages": [
+      "assets/images/places/beijing/BJ003_celebrity_01.jpeg",
+      "assets/images/places/beijing/BJ003_celebrity_02.jpeg"
+    ],
+    "verificationNote": "门店由用户确认，手牌现状待核实。 坐标由用户提供（GCJ-02）。"
+  },
+  {
+    "id": "BJ004",
+    "name": "赢福楼老北京涮肉（建国门店）",
+    "city": "北京",
+    "district": "朝阳区",
+    "tags": [
+      "同款美食"
+    ],
+    "address": "建国门外大街乙24号",
+    "longitude": 116.43895,
+    "latitude": 39.907755,
+    "navigationTip": "到店后询问同款座位及菜品。",
+    "description": "王源微博中的铜锅涮肉照片。",
+    "sameStyleSource": "王源微博",
+    "celebrityImages": [
+      "assets/images/places/beijing/BJ004_celebrity_01.jpeg"
+    ],
+    "verificationNote": "原图未标店名，门店关联来自粉丝攻略。 坐标由用户提供（GCJ-02）。"
+  },
+  {
+    "id": "BJ005",
+    "name": "朝阳公园",
+    "city": "北京",
+    "district": "朝阳区",
+    "tags": [
+      "同款机位"
+    ],
+    "address": "朝阳公园南路1号",
+    "longitude": 116.487007,
+    "latitude": 39.939629,
+    "navigationTip": "搜索朝阳公园三号篮球场，对照原图。",
+    "description": "王源在朝阳公园打篮球。",
+    "sameStyleSource": "王源 Instagram",
+    "celebrityImages": [
+      "assets/images/places/beijing/BJ005_celebrity_01.jpeg"
+    ],
+    "navigationTarget": "朝阳公园三号篮球场",
+    "verificationNote": "三号篮球场来自攻略，具体球场待核对。按用户要求采用此前检索的参考坐标，坐标系尚未核实为GCJ-02。"
+  },
+  {
+    "id": "BJ006",
+    "name": "故宫博物院",
+    "city": "北京",
+    "district": "东城区",
+    "tags": [
+      "同款机位"
+    ],
+    "address": "景山前街4号",
+    "longitude": 116.39072,
+    "latitude": 39.91658,
+    "navigationTip": "对照东华门及太和殿门前平台右侧机位，遵守景区开放规定。",
+    "description": "王源微博故宫照片。",
+    "sameStyleSource": "王源微博",
+    "celebrityImages": [
+      "assets/images/places/beijing/BJ006_celebrity_01.jpeg"
+    ],
+    "verificationNote": "景区或场馆参考点。按用户要求采用此前检索的参考坐标，坐标系尚未核实为GCJ-02。"
+  },
+  {
+    "id": "BJ007",
+    "name": "国家体育场（鸟巢）",
+    "city": "北京",
+    "district": "朝阳区",
+    "tags": [
+      "演唱会"
+    ],
+    "address": "奥林匹克公园国家体育场",
+    "longitude": 116.39056,
+    "latitude": 39.99167,
+    "navigationTip": "导航至国家体育场。",
+    "description": "北京站演唱会场馆。",
+    "sameStyleSource": "王源北京站演唱会",
+    "celebrityImages": [
+      "assets/images/places/beijing/BJ007_celebrity_01.jpeg"
+    ],
+    "verificationNote": "景区或场馆参考点。按用户要求采用此前检索的参考坐标，坐标系尚未核实为GCJ-02。"
+  },
+  {
+    "id": "BJ008",
+    "name": "华熙LIVE·五棵松",
+    "city": "北京",
+    "district": "海淀区",
+    "tags": [
+      "演唱会"
+    ],
+    "address": "复兴路69号",
+    "longitude": 116.279621,
+    "latitude": 39.910214,
+    "navigationTip": "地铁1号线五棵松站，前往体育馆。",
+    "description": "2024年客厅狂欢巡回演唱会北京站。",
+    "sameStyleSource": "2024王源「客厅狂欢」巡回演唱会北京站",
+    "celebrityImages": [
+      "assets/images/places/beijing/BJ008_celebrity_01.jpeg"
+    ],
+    "verificationNote": "用户确认的是华熙LIVE综合体参考点。 坐标由用户提供（GCJ-02）。"
+  }
+]

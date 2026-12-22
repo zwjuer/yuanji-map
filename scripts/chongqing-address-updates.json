@@ -1,0 +1,34 @@
+{
+  "addresses": {
+    "CQ012": "重庆市渝中区枇杷山正街70号附近",
+    "CQ020": "重庆市渝中区民权路88号，较场口地铁站2号口",
+    "CQ025": "重庆市南岸区会展中心公交站附近（攻略线索）",
+    "CQ049": "重庆市南岸区南滨路钟楼广场",
+    "CQ003": "重庆市南岸区上新街（历史取景地）",
+    "CQ005": "重庆市九龙坡区黄桷坪正街",
+    "CQ045": "重庆市沙坪坝区沙南街1号附1-8号3楼（历史门店）",
+    "CQ009": "重庆市渝北区北湖路6号2幢1-9号（历史地址）"
+  },
+  "newPlaces": [
+    {
+      "id": "CQ050",
+      "name": "龙记山城汤圆（巴南门店线索）",
+      "city": "重庆",
+      "district": "巴南区",
+      "category": [
+        "同款美食"
+      ],
+      "address": "重庆市巴南区新市街68-2号（同款门店线索）",
+      "description": "公开攻略将冰汤圆同款线索指向巴南区这家门店，具体分店、到访及营业情况仍需核实。",
+      "sameStyleSource": "品牌相关微博截图线索及公开攻略",
+      "sourceLinks": [
+        "https://post.smzdm.com/p/ago3qk3m/"
+      ],
+      "verificationStatus": "C",
+      "verificationNote": "截图仅支持冰汤圆线索，无法确认具体门店或到访事实。",
+      "locationVerificationStatus": "pending",
+      "operatingStatus": "unknown",
+      "placeRole": "celebrity_related"
+    }
+  ]
+}

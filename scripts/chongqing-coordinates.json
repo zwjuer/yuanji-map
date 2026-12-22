@@ -1,0 +1,86 @@
+{
+  "CQ028": {
+    "latitude": 29.568209,
+    "longitude": 106.57561,
+    "coordinateSystem": "WGS84",
+    "precision": "area",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Twin_River_Bridges_(Chongqing)#Qiansimen_Bridge"
+  },
+  "CQ048": {
+    "latitude": 29.5601,
+    "longitude": 106.57336,
+    "coordinateSystem": "WGS84",
+    "precision": "precise",
+    "sourceUrl": "https://mapcarta.com/W589752618"
+  },
+  "CQ034": {
+    "latitude": 29.56507,
+    "longitude": 106.5753,
+    "coordinateSystem": "WGS84",
+    "precision": "area",
+    "sourceUrl": "https://mapcarta.com/W939578294"
+  },
+  "CQ036": {
+    "latitude": 29.5497,
+    "longitude": 106.5362,
+    "coordinateSystem": "WGS84",
+    "precision": "area",
+    "sourceUrl": "https://www.wikidata.org/wiki/Q10567057"
+  },
+  "CQ022": {
+    "latitude": 29.52864,
+    "longitude": 106.50215,
+    "coordinateSystem": "WGS84",
+    "precision": "precise",
+    "sourceUrl": "https://mapcarta.com/W150364156"
+  },
+  "CQ021": {
+    "latitude": 29.3815,
+    "longitude": 106.50442,
+    "coordinateSystem": "WGS84",
+    "precision": "precise",
+    "sourceUrl": "https://mapcarta.com/W1222970270"
+  },
+  "CQ005": {
+    "latitude": 29.491319,
+    "longitude": 106.539482,
+    "coordinateSystem": "WGS84",
+    "precision": "area",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Grafitti_Street,_Tuyajie,_Jiulongpo,_Huangjueping,_Chongqing,_People%27s_Republic_of_China.jpg"
+  },
+  "CQ006": {
+    "latitude": 29.488716,
+    "longitude": 106.543108,
+    "coordinateSystem": "WGS84",
+    "precision": "precise",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Slow_Life_in_A_Tea_House_01.jpg"
+  },
+  "CQ001": {
+    "latitude": 29.58209,
+    "longitude": 106.58064,
+    "coordinateSystem": "WGS84",
+    "precision": "precise",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/Category:Former_site_of_French_Navy_Barracks_(Chongqing)"
+  },
+  "CQ026": {
+    "latitude": 29.55568,
+    "longitude": 106.53388,
+    "coordinateSystem": "WGS84",
+    "precision": "area",
+    "sourceUrl": "https://mapcarta.com/N661048844"
+  },
+  "CQ004": {
+    "latitude": 29.5529,
+    "longitude": 106.56534,
+    "coordinateSystem": "WGS84",
+    "precision": "area",
+    "sourceUrl": "https://mapcarta.com/N13844482901"
+  },
+  "CQ030": {
+    "latitude": 29.56047,
+    "longitude": 106.59169,
+    "coordinateSystem": "WGS84",
+    "precision": "area",
+    "sourceUrl": "https://mapcarta.com/W1478493350"
+  }
+}
