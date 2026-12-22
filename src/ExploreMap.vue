@@ -11,7 +11,7 @@ import {visualFor} from './placeVisuals.js'
 const props=defineProps({places:Array,cities:Array,center:Object,favorites:Array,checkins:Object})
 const emit=defineEmits(['favorite','add'])
 const filters=defineModel({type:Object,required:true})
-const listOpen=ref(false)
+const listOpen=ref(true)
 const results=ref(null)
 const previewDock=ref(null)
 const categories=['同款美食','同款机位','纪录片打卡点','演唱会']

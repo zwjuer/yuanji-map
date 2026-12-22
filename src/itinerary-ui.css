@@ -220,6 +220,33 @@
   flex: none;
 }
 
+@media (max-width: 760px) {
+  .route-metrics {
+    gap: 6px;
+    border: 0;
+    background: transparent;
+  }
+
+  .route-metrics > div,
+  .route-metrics > div + div {
+    min-width: 0;
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    background: var(--white);
+  }
+
+  .route-metrics dd {
+    margin: 0;
+    font-size: .92rem;
+  }
+
+  .itinerary .route-leg {
+    background: var(--light);
+    padding-block: 7px;
+    border-radius: 0 8px 8px 0;
+  }
+}
+
 @media (max-width: 490px) {
   .itinerary .stop-line {
     gap: 3px;
