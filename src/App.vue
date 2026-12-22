@@ -73,6 +73,7 @@ const newMapFilters=(city,selectedId='')=>({city,selectedId,query:'',district:''
 const mapFilters=ref(newMapFilters('重庆'))
 const cityBy=name=>cities.value.find(c=>c.name===name)||cities.value[0]
 const byId=id=>places.value.find(p=>p.id===canonicalId(id))
+const favoritePlaces=computed(()=>personal.favorites.map(byId).filter(Boolean))
 function returnToMap(){
  const place=detail.value
  if(place&&mapFilters.value.selectedId!==place.id)mapFilters.value=newMapFilters(place.city,place.id)
@@ -353,7 +354,7 @@ const planLines=computed(()=>output.value?.days.filter(d=>d.stops.length).map(d=
     <div class="actions compact"><label class="button photo-upload"><Icon name="camera" :size="16"/> {{personal.checkins[p.id].photo?'更换照片':'上传照片'}}<input type="file" accept="image/jpeg,image/png,image/webp" class="hidden-file" @change="uploadPhoto($event,p.id)"></label><button v-if="personal.checkins[p.id].photo" @click="delete personal.checkins[p.id].photo">移除照片</button><button class="quiet" @click="check(p.id)">取消打卡</button></div>
    </article>
   </div>
-  <div class="card card-body"><h2>收藏与行程</h2><p v-if="!personal.favorites.length&&!personal.guides.length&&!personal.saved.length">暂无收藏或行程。</p><ul><li v-for="p in displayPlaceIds(personal.favorites)" :key="p.id"><RouterLink :to="'/place/'+p.id">{{p.name}}</RouterLink></li><li v-for="g in guides.filter(g=>personal.guides.includes(g.id))" :key="g.id"><RouterLink :to="'/guide/'+g.id">{{g.title}}</RouterLink></li><li v-for="item in personal.saved" :key="item.id"><button @click="restoreRoute(item)">{{item.settings.city}} · {{item.settings.days}} 天 · {{item.date}}</button> <button @click="personal.saved.splice(personal.saved.indexOf(item),1)">移除</button></li></ul></div>
+  <div class="card card-body"><h2>收藏与行程</h2><p v-if="!favoritePlaces.length&&!personal.guides.length&&!personal.saved.length">暂无收藏或行程。</p><ul><li v-for="p in favoritePlaces" :key="p.id"><RouterLink :to="'/place/'+p.id">{{p.name}}</RouterLink></li><li v-for="g in guides.filter(g=>personal.guides.includes(g.id))" :key="g.id"><RouterLink :to="'/guide/'+g.id">{{g.title}}</RouterLink></li><li v-for="item in personal.saved" :key="item.id"><button @click="restoreRoute(item)">{{item.settings.city}} · {{item.settings.days}} 天 · {{item.date}}</button> <button @click="personal.saved.splice(personal.saved.indexOf(item),1)">移除</button></li></ul></div>
  </div>
 </div>
 <div class="actions backup-actions"><button @click="exportData">导出个人数据</button><label class="button">从 JSON 恢复<input type="file" accept=".json,application/json" class="hidden-file" @change="importData"></label><small>有效备份将替换当前记录。</small></div>
