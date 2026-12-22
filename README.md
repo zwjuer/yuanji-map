@@ -71,4 +71,4 @@ npm run dev
 
 同款地图配置 Web 端 JS API Key 后优先加载高德地图。复制 `.env.example` 为 `.env.local`，填写 `VITE_AMAP_KEY`。本机可填写 `VITE_AMAP_DEV_SECURITY_CODE` 后用 `pnpm run dev` 预览。生产构建使用 `VITE_AMAP_SERVICE_HOST` 指向自行配置的高德安全代理，不要提交密钥。没有凭据时继续加载 OpenStreetMap。
 
-同款地图默认使用 Stadia Maps 的 Alidade Bright，加载失败时回退至 OpenStreetMap。用启动脚本从 127.0.0.1 本地访问可使用 Stadia Maps 的开发免认证额度。公开托管时需在 Stadia Maps 注册站点域名。高德配置后可手动切换。
+公开部署默认使用 OpenStreetMap 底图。本机预览的同款地图优先使用 Stadia Maps 的 Alidade Bright，加载失败时回退至 OpenStreetMap。高德配置后可手动切换。

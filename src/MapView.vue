@@ -79,7 +79,8 @@ const zoom=ref(1), x=ref(0), y=ref(0)
 const surface=ref(null), width=ref(0), height=ref(0)
 const onlineAllowed=location.protocol==='http:'||location.protocol==='https:'
 const customTiles=import.meta.env.VITE_MAP_TILE_URL
-const useBright=ref(props.stickerPins&&!customTiles)
+const localHost=['localhost','127.0.0.1','[::1]'].includes(location.hostname)
+const useBright=ref(localHost&&props.stickerPins&&!customTiles)
 const tileUrl=computed(()=>customTiles||(useBright.value
  ? 'https://tiles.stadiamaps.com/tiles/alidade_bright/{z}/{x}/{y}.png'
  : 'https://tile.openstreetmap.org/{z}/{x}/{y}.png'))
