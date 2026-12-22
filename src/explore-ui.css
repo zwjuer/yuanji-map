@@ -181,9 +181,10 @@
  .explore-search .search-field svg{left:9px;width:15px}
  .explore-filters summary{padding-inline:8px;font-size:.81rem}
  .explore-map-hint{left:6px;bottom:23px;font-size:.69rem}
- .explore-dock{height:auto}
- .explore-preview-dock{max-height:none}
- .explore-result-list{display:none;max-height:330px}
+ .explore-dock{display:block;height:auto}
+ .explore-preview-dock{max-height:none;overflow:visible;margin-bottom:9px}
+ .explore-results{display:block}
+ .explore-result-list{display:none;overflow:visible;max-height:none}
  .explore-result-list.is-open{display:block}
  .explore-list-header{border-bottom:0}
  .explore-result-list.is-open{border-top:1px solid var(--explore-edge)}

@@ -87,6 +87,7 @@ const tileUrl=computed(()=>customTiles||(useBright.value
 const online=ref(onlineAllowed), tileReady=ref(false)
 watch(canUseAmap,available=>{if(!available&&real.value)switchMap()})
 let observer, timer, drag
+const loadedTiles=new Set(), failedTiles=new Set()
 const initialView=computed(()=>{
  const defaultLevel=props.center.zoom||13
  if(!props.stopNumbers||!locatedPoints.value.length)return {center:props.center,level:defaultLevel}
@@ -148,9 +149,17 @@ function failed(){
 }
 watch(()=>tiles.value.map(t=>t.id).join('|'),ids=>{
  clearTimeout(timer)
- if(ids&&!tileReady.value)timer=setTimeout(failed,8000)
+ const visibleIds=new Set(tiles.value.map(tile=>tile.id))
+ for(const id of loadedTiles)if(!visibleIds.has(id))loadedTiles.delete(id)
+ for(const id of failedTiles)if(!visibleIds.has(id))failedTiles.delete(id)
+ tileReady.value=loadedTiles.size>0
+ if(ids&&!tileReady.value)timer=setTimeout(failed,20000)
 })
-function received(){tileReady.value=true;clearTimeout(timer)}
+function received(tile){loadedTiles.add(tile.id);tileReady.value=true;clearTimeout(timer)}
+function tileFailed(tile){
+ failedTiles.add(tile.id)
+ if(tiles.value.every(({id})=>failedTiles.has(id)))failed()
+}
 function retry(){x.value=y.value=0;realError.value='';tileReady.value=false;online.value=true}
 function point(p){
  const location=toWgs84(p)
@@ -241,7 +250,7 @@ function resetView(){
     <path d="M-30 320C145 470 245 150 417 231S630 440 830 275" fill="none" stroke="#a9d3c8" stroke-width="48"/><path d="M-30 320C145 470 245 150 417 231S630 440 830 275" fill="none" stroke="#bbded5" stroke-width="35"/>
     <g fill="#648075" font-size="14" font-family="sans-serif" letter-spacing="4"><text x="105" y="110">山 林</text><text x="590" y="380">沿 江 步 道</text><text x="425" y="135">城市街区</text></g>
   </svg>
-  <img v-for="tile in tiles" :key="tile.id" class="street-tile" :src="tile.source" :style="{left:tile.left+'px',top:tile.top+'px'}" width="256" height="256" alt="" draggable="false" referrerpolicy="strict-origin-when-cross-origin" @load="tile.bright===useBright&&received()" @error="tile.bright===useBright&&failed()">
+  <img v-for="tile in tiles" :key="tile.id" class="street-tile" :src="tile.source" :style="{left:tile.left+'px',top:tile.top+'px'}" width="256" height="256" alt="" draggable="false" referrerpolicy="strict-origin-when-cross-origin" @load="tile.bright===useBright&&received(tile)" @error="tile.bright===useBright&&tileFailed(tile)">
   <svg class="maplines" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><polyline v-for="(line,i) in lines" :key="i" :points="line.map(p=>point(p).join(',')).join(' ')" fill="none" :stroke="['#00785d','#b77a33','#5666a9'][i%3]" :stroke-dasharray="stopNumbers?'6 5':undefined" stroke-linecap="round" stroke-width="3" vector-effect="non-scaling-stroke"/></svg>
   <button v-for="group in groups" :key="group.items[0].id" type="button" class="pin" :class="{cluster:group.items.length>1,checked:checked?.[group.items[0].id],active:group.items[0].id===highlight,'numbered-pin':stopNumbers?.[group.items[0].id]}" :style="{left:group.left+'%',top:group.top+'%','--pin-color':stopNumbers?'var(--green)':visualFor(primaryTag(group.items[0])).color}" :aria-label="group.items.length>1?'放大查看 '+group.items.length+' 个地点':stopNumbers?.[group.items[0].id]?'第 '+stopNumbers[group.items[0].id]+' 站 · '+group.items[0].name:group.items[0].name" :title="group.items.map(p=>p.name).join('、')" @click="selectGroup(group)">
    <span v-if="group.items.length>1">{{group.items.length}}</span><span v-else-if="stopNumbers?.[group.items[0].id]">{{stopNumbers[group.items[0].id]}}</span><Icon v-else :name="checked?.[group.items[0].id]?'check':visualFor(primaryTag(group.items[0])).icon" :size="16"/>

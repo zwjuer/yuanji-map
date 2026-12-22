@@ -29,7 +29,7 @@ const sourceImage=computed(()=>props.place.isMock?'':placeImages(props.place)[0]
  <PlaceActions :reference-only="place.referenceOnly" :added="added" :checked="checked" :navigation="navigation" @add="$emit('add')" @check="$emit('check')"/>
  <div class="preview-location"><Icon name="pin" :size="15"/><span>{{place.district||place.city}}</span></div>
  <p v-if="place.address" class="precision-note">{{place.address}}</p>
- <MediaFrame v-if="sourceImage" :src="sourceImage" class="preview-source-image"/>
+ <MediaFrame v-if="sourceImage" :src="sourceImage" :alt="place.name+'的地点图片'" class="preview-source-image" eager/>
  <SourceCard :place="place" compact/>
  <RouterLink class="text-link place-preview-detail" :to="'/place/'+place.id">查看完整详情 <Icon name="arrow" :size="15"/></RouterLink>
 </section>
