@@ -281,3 +281,4 @@ footer{border-top:1px solid var(--line);margin-top:45px}
  *,*::before,*::after{animation:none!important;transition:none!important}
 }
 
+.coordinate-grid{position:absolute;inset:0;pointer-events:none;background-color:#edf3eb;background-image:linear-gradient(#d4e2d6 1px,transparent 1px),linear-gradient(90deg,#d4e2d6 1px,transparent 1px);background-size:64px 64px}

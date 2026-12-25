@@ -1,4 +1,5 @@
 <script setup>
+import basemapKeys from './basemap-tiles.json'
 import {primaryTag} from './placeSource.js'
 import {computed,nextTick,onBeforeUnmount,onMounted,ref,watch} from 'vue'
 import {hasAmap,loadAmap} from './amap.js'
@@ -129,6 +130,17 @@ const frame=computed(()=>{
  const [cx,cy]=pixel(wgsCenter.value)
  return [cx-width.value*(.5+x.value/100),cy-height.value*(.5+y.value/100)]
 })
+const localTiles=computed(()=>{
+ if(!onlineAllowed||!width.value||!height.value)return []
+ const [left,top]=frame.value
+ const size=256*2**(level.value-12)
+ return basemapKeys.flatMap(key=>{
+  const [col,row]=key.split('-').map(Number)
+  const x=col*size-left,y=row*size-top
+  if(x>=width.value||y>=height.value||x+size<=0||y+size<=0)return []
+  return [{key,x,y,size,source:import.meta.env.BASE_URL+'basemap/'+key+'.svg'}]
+ })
+})
 const tiles=computed(()=>{
  if(!online.value||!width.value||!height.value)return []
  const [left,top]=frame.value, z=level.value, count=2**z, result=[]
@@ -145,7 +157,7 @@ function failed(){
  clearTimeout(timer)
  if(useBright.value){useBright.value=false;tileReady.value=false;return}
  online.value=false;tileReady.value=false
- realError.value='在线地图加载失败 · 已切换示意地图'
+ realError.value='街道底图暂不可用 · 当前显示地点坐标图'
 }
 watch(()=>tiles.value.map(t=>t.id).join('|'),ids=>{
  clearTimeout(timer)
@@ -160,10 +172,10 @@ function tileFailed(tile){
  failedTiles.add(tile.id)
  if(tiles.value.every(({id})=>failedTiles.has(id)))failed()
 }
-function retry(){x.value=y.value=0;realError.value='';tileReady.value=false;online.value=true}
+function retry(){realError.value='';tileReady.value=false;online.value=true}
 function point(p){
  const location=toWgs84(p)
- if(online.value&&width.value&&height.value){
+ if(width.value&&height.value){
   const [px,py]=pixel(location), [left,top]=frame.value
   return [(px-left)/width.value*100,(py-top)/height.value*100]
  }
@@ -189,7 +201,7 @@ const markerLabels=computed(()=>{
  })).filter(({x,y})=>x>22&&x<mapWidth-22&&y>26&&y<mapHeight-42)
  const candidates=markers.filter(({group})=>group.items.length===1)
  candidates.sort((a,b)=>Number(b.group.items[0].id===props.highlight)-Number(a.group.items[0].id===props.highlight))
- const boxes=[], labels=new Map(), maximum=mapWidth<510?2:6
+ const boxes=[], labels=new Map(), maximum=tileReady.value?(mapWidth<510?2:6):(mapWidth<510?6:12)
  for(const marker of candidates){
   const {group,x,y}=marker, place=group.items[0], selected=place.id===props.highlight
   if(!selected&&(level.value<12||labels.size>=maximum))continue
@@ -221,7 +233,7 @@ function scale(factor, anchorX=50, anchorY=50){
  const previousZoom=zoom.value
  const previousLevel=level.value
  zoom.value=Math.min(16,Math.max(.25,previousZoom*factor))
- const ratio=online.value&&width.value&&height.value
+ const ratio=width.value&&height.value
   ? 2**(level.value-previousLevel)
   : zoom.value/previousZoom
  x.value+=(anchorX-50-x.value)*(1-ratio)
@@ -243,13 +255,9 @@ function resetView(){
 </script>
 <template>
 <div v-if="real" class="map real-map"><div ref="target" class="real-map-target"></div><button class="switch-map" @click="switchMap">切换 OpenStreetMap</button></div>
-<div v-else ref="surface" class="map" :class="{'sticker-pins':stickerPins}" :aria-label="tileReady ? '真实街道地图' : '地点示意地图'" @wheel.prevent="wheel" @pointerdown="down" @pointermove="move" @pointerup="drag=null" @pointercancel="drag=null">
-  <svg v-if="!tileReady" viewBox="0 0 800 520" preserveAspectRatio="none" class="basemap" aria-hidden="true">
-    <path fill="#d7e8ce" d="M0 0H350L270 90 80 150 0 130ZM520 0H800V170L710 220 600 170 560 80ZM0 365L180 410 280 520H0ZM610 390L800 310V520H530Z"/>
-    <g fill="none" stroke="#fcfbf1" stroke-width="11"><path d="M-20 250 Q230 0 450 210T820 420M-30 435Q150 305 350 355T820 220M175 0Q120 190 330 320T410 540M460 0Q425 135 520 290T650 540M630 0Q690 120 660 260T725 540M0 100L780 490M70 540L700 0M0 180Q250 120 810 105"/></g>
-    <path d="M-30 320C145 470 245 150 417 231S630 440 830 275" fill="none" stroke="#a9d3c8" stroke-width="48"/><path d="M-30 320C145 470 245 150 417 231S630 440 830 275" fill="none" stroke="#bbded5" stroke-width="35"/>
-    <g fill="#648075" font-size="14" font-family="sans-serif" letter-spacing="4"><text x="105" y="110">山 林</text><text x="590" y="380">沿 江 步 道</text><text x="425" y="135">城市街区</text></g>
-  </svg>
+<div v-else ref="surface" class="map" :class="{'sticker-pins':stickerPins}" :aria-label="(tileReady||localTiles.length) ? '真实街道地图' : '地点坐标图'" @wheel.prevent="wheel" @pointerdown="down" @pointermove="move" @pointerup="drag=null" @pointercancel="drag=null">
+  <div class="coordinate-grid" aria-hidden="true" :style="{backgroundPosition: -frame[0]+'px '+(-frame[1])+'px'}"></div>
+  <img v-for="tile in localTiles" :key="tile.key" class="street-tile" :src="tile.source" :style="{left:tile.x+'px',top:tile.y+'px',width:tile.size+'px',height:tile.size+'px'}" alt="" draggable="false">
   <img v-for="tile in tiles" :key="tile.id" class="street-tile" :src="tile.source" :style="{left:tile.left+'px',top:tile.top+'px'}" width="256" height="256" alt="" draggable="false" referrerpolicy="strict-origin-when-cross-origin" @load="tile.bright===useBright&&received(tile)" @error="tile.bright===useBright&&tileFailed(tile)">
   <svg class="maplines" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><polyline v-for="(line,i) in lines" :key="i" :points="line.map(p=>point(p).join(',')).join(' ')" fill="none" :stroke="['#00785d','#b77a33','#5666a9'][i%3]" :stroke-dasharray="stopNumbers?'6 5':undefined" stroke-linecap="round" stroke-width="3" vector-effect="non-scaling-stroke"/></svg>
   <button v-for="group in groups" :key="group.items[0].id" type="button" class="pin" :class="{cluster:group.items.length>1,checked:checked?.[group.items[0].id],active:group.items[0].id===highlight,'numbered-pin':stopNumbers?.[group.items[0].id]}" :style="{left:group.left+'%',top:group.top+'%','--pin-color':stopNumbers?'var(--green)':visualFor(primaryTag(group.items[0])).color}" :aria-label="group.items.length>1?'放大查看 '+group.items.length+' 个地点':stopNumbers?.[group.items[0].id]?'第 '+stopNumbers[group.items[0].id]+' 站 · '+group.items[0].name:group.items[0].name" :title="group.items.map(p=>p.name).join('、')" @click="selectGroup(group)">
@@ -258,8 +266,9 @@ function resetView(){
   </button>
   <div class="zoom"><button aria-label="放大" @click="scale(2)"><Icon name="plus" :size="18"/></button><button aria-label="缩小" @click="scale(.5)"><Icon name="minus" :size="18"/></button><button aria-label="复位" @click="resetView"><Icon name="reset" :size="18"/></button></div>
   <div class="map-provider"><button v-if="canUseAmap" @click="switchMap">高德底图</button><button v-if="!online && onlineAllowed" @click="retry">重试真实地图</button></div>
-  <span v-if="online" class="mapnote">{{tileReady ? (points.some(p=>p.isMock)?"真实底图 · 示例点位":"真实街道底图") : "正在加载真实地图…"}} <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">© OpenStreetMap contributors</a><template v-if="useBright"> · © <a href="https://stadiamaps.com/attribution/" target="_blank" rel="noopener">Stadia Maps</a> · © <a href="https://openmaptiles.org/" target="_blank" rel="noopener">OpenMapTiles</a></template></span>
-  <span v-else class="mapnote">{{realError || "离线示意地图 · 本地服务支持联网底图"}}</span>
+  <span v-if="online&&(tileReady||!localTiles.length)" class="mapnote">{{tileReady ? (points.some(p=>p.isMock)?"真实底图 · 示例点位":"真实街道底图") : "地点坐标图 · 正在加载街道"}} <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">© OpenStreetMap contributors</a><template v-if="useBright"> · © <a href="https://stadiamaps.com/attribution/" target="_blank" rel="noopener">Stadia Maps</a> · © <a href="https://openmaptiles.org/" target="_blank" rel="noopener">OpenMapTiles</a></template></span>
+  <span v-else-if="!localTiles.length" class="mapnote">{{realError || "地点坐标图"}}</span>
+  <span v-if="localTiles.length&&!tileReady" class="mapnote">城市街道底图 · <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">© OpenStreetMap</a> · <a href="https://openfreemap.org/" target="_blank" rel="noopener">OpenFreeMap</a></span>
 </div>
 </template>
 
